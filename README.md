@@ -1,12 +1,21 @@
-# React + Vite
+# ⚡ Recoil Task Manager
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Gerenciador de tarefas avançado com foco em performance e estado atômico, desenvolvido com **React**, **Recoil** e **TypeScript**.
 
-Currently, two official plugins are available:
+## 🚀 Tecnologias
+* **React**: Biblioteca base para UI.
+* **Recoil**: Gerenciamento de estado atômico e seletores derivados.
+* **TypeScript**: Tipagem estrita para segurança de dados globais.
+* **Tailwind CSS**: Estilização moderna e responsiva.
+* **Jest**: Testes de lógica de estado e seletores.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🛠️ Funcionalidades
+- Gestão de estado global sem prop drilling.
+- Filtros dinâmicos e cálculos automáticos via Seletores.
+- Persistência automática em LocalStorage.
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🧪 Como rodar
+```bash
+npm install
+npm start
+npm test
